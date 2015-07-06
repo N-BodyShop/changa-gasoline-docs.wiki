@@ -1,10 +1,10 @@
 Here you can find a description of all the parameters supported by
-ChaNGa. This list is probably incomplete, so please update this page if
+Gasoline/ChaNGa. This list is probably incomplete, so please update this page if
 you notice something missing.
 
 Normally parameters are set by a keyword in the parameter file. Note
 that these keywords follow a
-[http://en.wikipedia.org/wiki/Hungarian\_notation Hungarian Notation]
+[Hungarian Notation](http://en.wikipedia.org/wiki/Hungarian\_notation)
 style where the first few characters indicate the type of variable.
 Parameters can be set (or overwritten) by command line switches as well.
 
@@ -45,7 +45,8 @@ Boundary condition options
 -   <code>dEwhCut</code> Fourier space cutoff in the Ewald expansion.
     The command line option is <code>-ewh</code>. The default is 2.8.
 
-== Cosmology options ==
+Cosmology options
+=================
 
 -   <code>bComove</code>: Use cosmological comoving coordinates for
     integration. The default is off.
@@ -123,11 +124,6 @@ Force accuracy options
     switch from <code>dTheta</code> to <code>dTheta2</code>. The command
     line option is <code>-aswitchTheta</code>. The default is 1/3 (z =
     2).
--   <code>iOrder</code> : Order of multiple expansion to use. This is
-    ignored and is here for backwards compatibility with PKDGRAV. In
-    ChaNGa, the multiple order is set by the compile time define
-    <code>-DHEXADECAPOLE</code>. Multipole expansions are to quadrapole
-    order if HEXADECAPOLE is not set.
 -   <code>bDoGravity</code> : Enable gravitational forces. The command
     line option is <code>-g</code>. The default is enabled.
 -   <code>dSoft</code> : Set the gravitational softening of all the
@@ -135,7 +131,7 @@ Force accuracy options
     is to read in the softenings from the input file.
 -   <code>bPhysicalSoft</code> : For cosmology simulations, use physical
     rather than comoving softenings. The command line option is
-    <code>+PhysSoft</code>. This only has an effect if ChaNGa is
+    <code>+PhysSoft</code>. This only has an effect if Gasoline/ChaNGa is
     compiled with the <code>-DCHANGESOFT</code> define.
 -   <code>dSoftMax</code> : Maximum comoving softening when using the
     <code>bPhysicalSoft</code> parameter. The command line option is
@@ -259,8 +255,7 @@ Input/Output options
     Output files are in tipsy standard format.
 -   <code>iLogInterval</code> : This determines how often an entry will
     be made into the log file, which has the filename
-    <code>achOutFile.log</code>. You can learn about the contents of the
-    log files on the [[Research:ChaNGa LogFile Contents]] page. The
+    <code>achOutFile.log</code>.  The
     command line version of this is <code>-ol</code>.
 -   <code>bDoDensity</code> : Output a file of mass densities after
     writing a simulation output. The command line version is
@@ -295,12 +290,12 @@ Checkpoint/Restart options
 
 -   <code>iWallRunTime</code> : Number of wall clock minutes available
     for running. The command line version of this is <code>-wall</code>.
-    ChaNGa will attempt to limit its run time to less than this number
+    Gasoline/ChaNGa will attempt to limit its run time to less than this number
     of minutes. When time is running out, it will write a checkpoint and
     exit.
 
 If a file named <code>STOP</code> is created in the directory in which
-ChaNGa is running, it will write a checkpoint and exit at the end of the
+Gasoline/ChaNGa is running, it will write a checkpoint and exit at the end of the
 currently running major timestep.
 
 -   <code>iStartStep</code> : Timestep at which to begin the simulation.
@@ -314,7 +309,7 @@ currently running major timestep.
 Movie Making options
 ====================
 
-ChaNGa has the ability to generate movie frames on the fly in PPM
+Gasoline/ChaNGa has the ability to generate movie frames on the fly in PPM
 format. The interval between frames is controlled by either: \*
 <code>dDumpFrameTime</code> : simulation time interval between frames.
 \* <code>dDumpFrameStep</code> : number of timesteps between frames. If
@@ -323,9 +318,8 @@ neither of these options are set, the the movie outputs are disabled.
 -   <code>iDirectory</code> : number of director files, each producing a
     separate movie. The command line option is <code>-idr</code>
 
-The rendering of the frames is controlled by the .director file. See the
-<code>movie/director.README</code> file in the ChaNGa distribution for
-an explanation of this file.
+The rendering of the frames is controlled by the .director file.
+Please add documentation for this file here.
 
 Model Specific Options
 ======================
@@ -335,7 +329,7 @@ The following are options peculiar to specific types of simulations.
 ### Grow Mass Options
 
 Creating an equilibrium galaxy sometimes involves adiabatically growing
-one component. ChaNGa has the ability to slowly grow (or shrink) the
+one component. Gasoline/ChaNGa has the ability to slowly grow (or shrink) the
 mass of a subset of particles. \* <code>bDynGrowMass</code> : particles
 which are growing are also moving, as opposed to being locked in place.
 The command line option is <code>+gdm</code>. \* <code>nGrowMass</code>
