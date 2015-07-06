@@ -8,7 +8,8 @@ that these keywords follow a
 style where the first few characters indicate the type of variable.
 Parameters can be set (or overwritten) by command line switches as well.
 
-== Parallel Performance Options ==
+Parallel Performance Options
+============================
 
 -   <code>nBucket</code>: Maximum number of particles in the leaves of
     the tree. This is <code>-b</code> in the command line. This is a
@@ -18,7 +19,8 @@ Parameters can be set (or overwritten) by command line switches as well.
     faster. If the number is too low, gravity can slow down again due to
     less processor pipelining.
 
-== Boundary condition options ==
+Boundary condition options
+==========================
 
 -   <code>bPeriodic</code> Use periodic boundary conditions. The command
     line version is <code>+per</code>.
@@ -69,7 +71,8 @@ Parameters can be set (or overwritten) by command line switches as well.
 
 -   <code>dRedTo</code>: Final redshift to which to run the simulation.
 
-== Timestepping options ==
+Timestepping options
+====================
 
 -   <code>dDelta</code> : The timestep to use when integrating the
     equations of motion in the simulation. The command line version of
@@ -106,7 +109,8 @@ Parameters can be set (or overwritten) by command line switches as well.
     can be divided. This parameter is ignored and is here for backwards
     compatibility with PKDGRAV. The compiled in value is 30.
 
-== Force accuracy options ==
+Force accuracy options
+======================
 
 -   <code>dTheta</code> : The opening angle that determines when to open
     a branch in the tree. Smaller <code>dTheta</code> means more nodes
@@ -142,7 +146,8 @@ Parameters can be set (or overwritten) by command line switches as well.
     <code>dSoftMax</code>. That is, the softening becomes comoving for
     <code>1 + z \> dSoftMax</code>.
 
-== Smooth Particle Hydrodynamics options ==
+Smooth Particle Hydrodynamics options
+=====================================
 
 -   <code>nSmooth</code> : The number of particles in the SPH smoothing
     kernel. The command line option is <code>-nsm</code>. The default is
@@ -209,7 +214,8 @@ that G = 1. That is the time unit will be <math>\sqrt{1/G \rho}</math>.
     from them. Otherwise the default value is 1.0. The command line
     option is <code>-gcnst</code>.
 
-=== SPH Time stepping ===
+SPH Time stepping
+=================
 
 -   <code>bSphStep</code> : enable SPH based timestep criteria. The
     command line option is <code>+ss</code>.
@@ -226,7 +232,8 @@ that G = 1. That is the time unit will be <math>\sqrt{1/G \rho}</math>.
     adiabatically or by cooling). The default is 0.25. The command line
     option is <code>-etau</code>.
 
-== Input/Output options ==
+Input/Output options
+====================
 
 -   <code>iVerbosity</code> : produce verbose diagnostic output. A
     higher argument increases the verbosity. The command line option is
@@ -274,7 +281,8 @@ that G = 1. That is the time unit will be <math>\sqrt{1/G \rho}</math>.
 -   <code>bDoCSound</code> : Output arrays of sound speeds. The command
     line version is <code>+csound</code>. The default is off.
 
-== Checkpoint/Restart options ==
+Checkpoint/Restart options
+==========================
 
 -   <code>iCheckInterval</code> : This determines how often to write
     checkpoint files. The command line version of this is
@@ -291,12 +299,6 @@ that G = 1. That is the time unit will be <math>\sqrt{1/G \rho}</math>.
     of minutes. When time is running out, it will write a checkpoint and
     exit.
 
--   <code>+restart directory</code> : this is only a command line
-    option. Note that if this option is given, all other command
-    arguments and the parameter file will be ignored. The calculation
-    will continue from the checkpoint written in <code>directory</code>
-    using all parameters from that checkpoint.
-
 If a file named <code>STOP</code> is created in the directory in which
 ChaNGa is running, it will write a checkpoint and exit at the end of the
 currently running major timestep.
@@ -309,7 +311,8 @@ currently running major timestep.
     through the simulation, and only <code>nSteps-iStartStep</code> more
     steps will be taken.
 
-== Movie Making options ==
+Movie Making options
+====================
 
 ChaNGa has the ability to generate movie frames on the fly in PPM
 format. The interval between frames is controlled by either: \*
@@ -320,19 +323,16 @@ neither of these options are set, the the movie outputs are disabled.
 -   <code>iDirectory</code> : number of director files, each producing a
     separate movie. The command line option is <code>-idr</code>
 
--   <code>bLiveViz</code> : enable real-time simulation rendering. See
-    [[Research:ChaNGa\#Visualization]] for details. The command line
-    option is <code>+liveviz</code>.
-
 The rendering of the frames is controlled by the .director file. See the
 <code>movie/director.README</code> file in the ChaNGa distribution for
 an explanation of this file.
 
-== Model Specific Options ==
+Model Specific Options
+======================
 
 The following are options peculiar to specific types of simulations.
 
-=== Grow Mass Options ===
+### Grow Mass Options
 
 Creating an equilibrium galaxy sometimes involves adiabatically growing
 one component. ChaNGa has the ability to slowly grow (or shrink) the
