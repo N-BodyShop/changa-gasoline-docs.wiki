@@ -1,7 +1,7 @@
 Understanding Units
 ===================
 
-The key constraint for units is that ChaNGa requires G = 1.  Hence if you choose two out of the three possible dimensions, the third is always chosen for you.  The two dimensions that are specifiable in the parameter file are mass in "dMSolUnit" and length in "dKpcUnit".  The time dimension is determined from these two.  A simple example is from the solar system: if the mass unit is 1 Solar mass ("dMSolUnit = 1") and the length unit is 1 AU ("dKpcUnit = 4.8481368e-09"), then the time unit is (1 year/ (2 pi)), since the Earth moves one radian in one time unit.  Another example is convenient unit system for galactic dynamics: with a time unit of 1 gigayear and a length unit of 1 kiloparsec (dKpcUnit = 1), the mass unit is required to be 2.2222858e5 Solar Masses ("dMSolUnit = 2.2222858e5").  Conveniently, 1 kpc/gigayear = .9778 km/s.
+The key constraint for units is that gasoline/ChaNGa require G = 1.  Hence if you choose two out of the three possible dimensions, the third is always chosen for you.  The two dimensions that are specifiable in the parameter file are mass in "dMSolUnit" and length in "dKpcUnit".  The time dimension is determined from these two.  A simple example is from the solar system: if the mass unit is 1 Solar mass ("dMSolUnit = 1") and the length unit is 1 AU ("dKpcUnit = 4.8481368e-09"), then the time unit is (1 year/ (2 pi)), since the Earth moves one radian in one time unit.  Another example is convenient unit system for galactic dynamics: with a time unit of 1 gigayear and a length unit of 1 kiloparsec (dKpcUnit = 1), the mass unit is required to be 2.2222858e5 Solar Masses ("dMSolUnit = 2.2222858e5").  Conveniently, 1 kpc/gigayear = .9778 km/s.
 
 ### Units in cosmology
 
