@@ -1,3 +1,19 @@
+Table of Contents
+=================
+
+  * [Parallel Performance Options](#parallel-performance-options)
+  * [Boundary condition options](#boundary-condition-options)
+  * [Cosmology options](#cosmology-options)
+  * [Timestepping options](#timestepping-options)
+  * [Force accuracy options](#force-accuracy-options)
+  * [Smooth Particle Hydrodynamics options](#smooth-particle-hydrodynamics-options)
+  * [SPH Time stepping](#sph-time-stepping)
+  * [Input/Output options](#inputoutput-options)
+  * [Checkpoint/Restart options](#checkpointrestart-options)
+  * [Movie Making options](#movie-making-options)
+  * [Model Specific Options](#model-specific-options)
+      * [Grow Mass Options](#grow-mass-options)
+
 Here you can find a description of all the parameters supported by
 Gasoline/ChaNGa. This list is probably incomplete, so please update this page if
 you notice something missing.
