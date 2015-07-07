@@ -24,12 +24,13 @@ struct gas_particle {
         float vel[3];
         float rho;
         float temp;
-        float hsmooth;
+        float eps;
         float metals ;
         float phi ;
     } ;
 ```
-where `mass`, `pos` and `vel` are obvious, `rho` is the gas density, `temp` is the gas temperature, `hsmooth` is the _gravitational_ softening, `metals` is the metalicity and `phi` is the gravitational potential.
+where `mass`, `pos` and `vel` are obvious, `rho` is the gas density, `temp` is the gas temperature, `eps` is the _gravitational_ softening, `metals` is the metalicity and `phi` is the gravitational potential.
+Note that some codes stored SPH smoothing length in place of eps.  Gasoline and CHANGA do not do this.
 
 Following the gas particles (or the header if `nsph = 0`) is an array of `ndark` dark matter particle structures defined by:
 ```
