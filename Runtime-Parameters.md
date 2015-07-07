@@ -326,9 +326,11 @@ Movie Making options
 ====================
 
 Gasoline/ChaNGa has the ability to generate movie frames on the fly in PPM
-format. The interval between frames is controlled by either: \*
-<code>dDumpFrameTime</code> : simulation time interval between frames.
-\* <code>dDumpFrameStep</code> : number of timesteps between frames. If
+format. The interval between frames is controlled by either: 
+
+-   <code>dDumpFrameTime</code> : simulation time interval between frames.
+
+-   <code>dDumpFrameStep</code> : number of timesteps between frames. If
 neither of these options are set, the the movie outputs are disabled.
 
 -   <code>iDirectory</code> : number of director files, each producing a
@@ -346,14 +348,17 @@ The following are options peculiar to specific types of simulations.
 
 Creating an equilibrium galaxy sometimes involves adiabatically growing
 one component. Gasoline/ChaNGa has the ability to slowly grow (or shrink) the
-mass of a subset of particles. \* <code>bDynGrowMass</code> : particles
+mass of a subset of particles. 
+-   <code>bDynGrowMass</code> : particles
 which are growing are also moving, as opposed to being locked in place.
-The command line option is <code>+gdm</code>. \* <code>nGrowMass</code>
-: the number of particles which are growing. These are the first
+The command line option is <code>+gdm</code>. 
+-   <code>nGrowMass</code> : the number of particles which are growing.
+These are the first
 particles in the input file. The command line option is
-<code>-gnm</code>. \* <code>dGrowDeltaM</code> : the total growth in
-mass per particle. The command line option is <code>-gmdm</code>. \*
-<code>dGrowStartT</code> : simulation time at which to start growing the
-particle mass. The command line option is <code>-gmst</code>. \*
-<code>dGrowEndT</code> : simulation time at which to stop growing the
+<code>-gnm</code>. 
+-   <code>dGrowDeltaM</code> : the total growth in
+mass per particle. The command line option is <code>-gmdm</code>. 
+-   <code>dGrowStartT</code> : simulation time at which to start growing the
+particle mass. The command line option is <code>-gmst</code>. 
+-   <code>dGrowEndT</code> : simulation time at which to stop growing the
 particle mass. The command line option is <code>-gmet</code>.
