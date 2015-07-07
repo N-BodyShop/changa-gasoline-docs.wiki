@@ -30,3 +30,34 @@ struct gas_particle {
     } ;
 ```
 where `mass`, `pos` and `vel` are obvious, `rho` is the gas density, `temp` is the gas temperature, `hsmooth` is the _gravitational_ softening, `metals` is the metalicity and `phi` is the gravitational potential.
+
+Following the gas particles (or the header if `nsph = 0`) is an array of `ndark` dark matter particle structures defined by:
+```
+struct dark_particle {
+    float mass;
+    float pos[3];
+    float vel[3];
+    float eps;
+    float phi ;
+} ;
+```
+where `mass`, `pos` and `vel` are obvious, `eps` is the _gravitational_ softening, and `phi` is the gravitational potential.
+
+Following the dark matter particles is an array of `nstar` star particle structures defined by:
+```
+struct star_particle {
+    float mass;
+    float pos[3];
+    float vel[3];
+    float metals ;
+    float tform ;
+    float eps;
+    float phi ;
+} ;
+```
+where `mass`, `pos` and `vel` are obvious, `metals` is the stellar metalicity, `tform` is the formation time, `eps` is the _gravitational_ softening, and `phi` is the gravitational potential.
+
+## Standard Tipsy
+
+Different systems can have different binary representations of the above structures.  In order to ease portability of the tipsy files between systems, a _standard tipsy_ format was introduced based on the [XDR](https://en.wikipedia.org/wiki/External_Data_Representation) format.  This standard differs from the binary format of most Intel based processors in that it is big-endian (most significant
+byte stored first).
