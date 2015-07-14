@@ -333,7 +333,7 @@ format. The interval between frames is controlled by either:
 -   <code>dDumpFrameStep</code> : number of timesteps between frames. If
 neither of these options are set, the the movie outputs are disabled.
 
--   <code>iDirectory</code> : number of director files, each producing a
+-   <code>iDirector</code> : number of director files, each producing a
     separate movie. The command line option is <code>-idr</code>
 
 The rendering of the frames is controlled by the .director file.
